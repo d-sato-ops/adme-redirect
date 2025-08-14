@@ -1,0 +1,10 @@
+<!doctype html><html lang="ja"><meta charset="utf-8">
+<title>Adme Redirect</title>
+<script>
+  // LIFF URLの ?ref=xxxx をそのままWebchatに引き継ぐ
+  const qs = location.search; // 例: "?ref=agentA"
+  const WEBCHAT = "https://cdn.botpress.cloud/webchat/v3.2/shareable.html?configUrl=https://files.bpcontent.cloud/2025/08/08/07/20250808075004-Z1YP2PSP.json";
+  const join = WEBCHAT.includes("?") ? "&" : "?";
+  location.replace(WEBCHAT + (qs ? (join + qs.slice(1)) : ""));
+</script>
+<body>開いています…</body></html>
